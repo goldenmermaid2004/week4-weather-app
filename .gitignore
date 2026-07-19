@@ -1,0 +1,26 @@
+# Secrets / local env
+.env
+.env.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+*.iml
+
+# Python tooling (docs generators)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build / temp
+node_modules/
+dist/
+.cache/
+*.log
+
+# Cursor
+.cursor/
